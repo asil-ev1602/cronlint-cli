@@ -1,0 +1,17 @@
+[project]
+name = 'cronlint-cli'
+version = '0.1.0'
+description = 'Crontab linter for invalid fields and overlapping schedules.'
+requires-python = '>=3.10'
+authors = [{ name = 'Janneke Smit' }]
+dependencies = []
+
+[project.scripts]
+cronlint = 'cronlint.cli:main'
+
+[build-system]
+requires = ['setuptools>=68']
+build-backend = 'setuptools.build_meta'
+
+[tool.setuptools.packages.find]
+include = ['cronlint*']
