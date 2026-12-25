@@ -56,6 +56,10 @@ class OverlapTest(unittest.TestCase):
         assert left and right
         self.assertEqual(find_overlaps([left, right], 60, datetime(2024, 1, 1)), [])
 
+    def test_zero_window_rejected(self) -> None:
+        with self.assertRaises(ValueError):
+            find_overlaps([], 0, datetime(2024, 1, 1))
+
 
 if __name__ == '__main__':
     unittest.main()
